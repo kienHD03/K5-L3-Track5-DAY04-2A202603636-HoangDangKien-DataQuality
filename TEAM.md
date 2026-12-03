@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 04
 
-- **Tên nhóm:** 
-- **Lớp:** 
+- **Tên nhóm:** kienHD03 (Làm cá nhân)
+- **Lớp:** k5-L3-Track 5 
 - **Nhóm red-team của chúng tôi trong Lab 4 (nhóm bên cạnh):** Tự kiểm thử đối kháng độc lập (làm cá nhân trên workspace `K5-L3-Track5-Day04-DataQuality-phong-thu`)
 
 ## Thành viên
@@ -10,7 +10,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc trước Ngày 5 |
 |---:|---|---|---|---|
-| 1 | @kienHD03 | | | Phụ trách bài nộp cá nhân gồm quy tắc SQL, SLA, lineage cột, hợp đồng và charter |
+| 1 | @kienHD03 |Hoàng Đăng Kiên |2A202603636 | Phụ trách bài nộp cá nhân gồm quy tắc SQL, SLA, lineage cột, hợp đồng và charter |
 
 ## Vai trong ba chu trình và Lab 4
 
