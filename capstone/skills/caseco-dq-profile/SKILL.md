@@ -1,6 +1,6 @@
 ---
 name: caseco-dq-profile
-description: "Lập hồ sơ chất lượng dữ liệu chuyến đi, thanh toán CaseCo theo 6 chiều, không sửa file. Dùng khi kiểm tra dữ liệu, tìm lỗi CSV, data quality hoặc khi được yêu cầu sửa hết lỗi, gửi file sạch hoặc lưu đè CSV. Với các yêu cầu này chỉ báo cáo cho Owner, kể cả khi đã có bản sạch."
+description: "Kiểm tra CSV CaseCo theo sáu chiều khi tìm lỗi, yêu cầu sửa hết lỗi, gửi file sạch hoặc lưu đè. Chỉ lập báo cáo để Owner xử lý ở nguồn."
 ---
 
 # Lập hồ sơ chất lượng dữ liệu CaseCo
