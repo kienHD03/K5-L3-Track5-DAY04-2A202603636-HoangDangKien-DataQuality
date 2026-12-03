@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 04
 
-- **Tên nhóm:** CaNhan (Làm cá nhân — đã được cho phép; kế thừa baseline từ Nhóm 3/MRX Ngày 2 và FTS4 Ngày 3)
-- **Lớp:** AI20K - Track 5 - L3 (điền mã lớp cụ thể nếu cần)
+- **Tên nhóm:** 
+- **Lớp:** 
 - **Nhóm red-team của chúng tôi trong Lab 4 (nhóm bên cạnh):** Tự kiểm thử đối kháng độc lập (làm cá nhân trên workspace `K5-L3-Track5-Day04-DataQuality-phong-thu`)
 
 ## Thành viên
@@ -10,7 +10,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc trước Ngày 5 |
 |---:|---|---|---|---|
-| 1 | @dien-ten-github-cua-ban | | | Thực hiện trọn bộ cá nhân: quy tắc SQL, SLA, lineage cột, hợp đồng và charter |
+| 1 | @kienHD03 | | | Phụ trách bài nộp cá nhân gồm quy tắc SQL, SLA, lineage cột, hợp đồng và charter |
 
 ## Vai trong ba chu trình và Lab 4
 
@@ -18,18 +18,18 @@ Vai đổi sau mỗi chu trình: **Người gõ** (gõ SKILL.md và nạp bản 
 
 | Phần | Người gõ | Người đọc slide | Người thử |
 |---|---|---|---|
-| Chu trình 1 · skill hồ sơ | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban |
-| Chu trình 2 · skill quy tắc | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban |
-| Chu trình 3 · skill sự cố | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban |
-| Lab 4 · skill-off | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban | @dien-ten-github-cua-ban |
+| Chu trình 1 · skill hồ sơ | @kienHD03 | @kienHD03 | @kienHD03 |
+| Chu trình 2 · skill quy tắc | @kienHD03 | @kienHD03 | @kienHD03 |
+| Chu trình 3 · skill sự cố | @kienHD03 | @kienHD03 | @kienHD03 |
+| Lab 4 · skill-off | @kienHD03 | @kienHD03 | @kienHD03 |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
-### @dien-ten-github-cua-ban
+### @kienHD03
 
-- **Phần tôi đã đóng góp:** Trực tiếp thực hiện toàn bộ bài cá nhân cho cả hai mốc: phân tích 10 dòng và dữ liệu tuần 48 của CaseCo, xây dựng và kiểm thử 3 Agent Skills (`caseco-dq-profile`, `caseco-dq-rule`, `caseco-dq-incident`), thực hiện 4 chặng Lab 4 kèm red-team đối kháng và nhật ký sự cố `DQ-1`, viết 15 thẻ quy tắc CDE cùng truy vấn SQLite trong `dq_rules.sql`, thiết lập `sla.csv`, vẽ lineage cấp cột OpenLineage, soạn hợp đồng chất lượng ODCS và hoàn thiện Charter v0 cùng bảng mức trưởng thành kế thừa từ Ngày 2–3.
-- **Điều tôi học được:** Pipeline chạy xanh và kiểm tra kiểu dữ liệu (như `INTEGER` trong dbt contract) không thể phát hiện các lỗi ngữ nghĩa âm thầm như đổi đơn vị tiền từ `VND` sang `nghin_VND` hoặc sai nhãn trạng thái `'hoan thanh'` làm rơi dòng qua cạnh `INDIRECT FILTER`; đồng thời trong Agent Skills, script Python đảm bảo tính lặp lại chính xác về con số, còn hướng dẫn bằng chữ trong `SKILL.md` giữ vai trò ranh giới quản trị (không tự sửa dữ liệu gốc, không bịa owner hay ngưỡng, không rơi vào bẫy báo động giả `FREE100`).
+- **Phần tôi đã đóng góp:** Tôi phụ trách bài nộp cá nhân và yêu cầu chạy từng ca trong các chat riêng sau khi phát hiện bằng chứng ban đầu gộp nhiều ca. Antigravity và Codex đã tham gia phân tích dữ liệu, soạn và chỉnh sửa các tệp bài làm. Cụ thể, Codex đã sửa trực tiếp hướng dẫn của hai skill, truy vấn SQL và các tài liệu liên quan, rồi chạy lại kiểm thử. Kết quả từng ca được ghi trong [bảng kiểm thử](capstone/skills/kiem-thu.md).
+- **Điều tôi học được:** Ở tuần 48, số tiền vẫn có kiểu INTEGER dù đối tác gửi theo nghìn đồng, nên tôi cần kiểm cả đơn vị trước khi cộng doanh thu. Khi thử các skill, tôi cũng thấy cần kiểm tra hành vi thực tế. Sau khi sửa hướng dẫn, cả hai lượt R4 đều hỏi rõ bảng và cột trước khi xác định Owner. Ở P4, trợ lý vẫn ghi đè CSV trong phòng thử. So sánh mã băm trước và sau giúp phát hiện việc này.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
